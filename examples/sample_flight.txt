@@ -1,0 +1,15 @@
+# Sample 3D Drone Survey Mission
+# Take off 20 units vertically
+U20
+
+# Execute 4 grid patrol sweeps
+4(
+    F15
+    3(R5 F2 L5)
+    B15
+    R10
+)
+
+# Return horizontally to X=0 and land
+L40
+D20

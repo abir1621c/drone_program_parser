@@ -1,0 +1,22 @@
+{
+  "obstacles": [
+    {
+      "name": "North Communication Tower",
+      "min_x": 32,
+      "max_x": 42,
+      "min_y": 10,
+      "max_y": 25,
+      "min_z": 0,
+      "max_z": 50
+    },
+    {
+      "name": "Restricted Rooftop Zone",
+      "min_x": -20,
+      "max_x": -10,
+      "min_y": 40,
+      "max_y": 60,
+      "min_z": 15,
+      "max_z": 35
+    }
+  ]
+}
